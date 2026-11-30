@@ -4,4 +4,4 @@ The Homing Object Plugin holds 2 scripts which when attached to an object, hone 
 
 # How To Install
 
-Download the .unitypackage attached below and import it into your Unity project by going to the Assets tab and picking -> Import Package -> Custom Package.
+Go to the releases page in this repository and download the .unitypackage attached and import it into your Unity project by going to the Assets tab and picking -> Import Package -> Custom Package.
